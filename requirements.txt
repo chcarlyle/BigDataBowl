@@ -1,0 +1,11 @@
+pandas
+numpy 
+seaborn
+matplotlib
+scipy
+tqdm
+scikit-learn
+ipykernel
+plotly
+nbformat>=4.2.0
+ipywidgets
